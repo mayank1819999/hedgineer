@@ -1,0 +1,7 @@
+yfinance
+fastapi
+uvicorn
+redis
+pandas
+openpyxl
+requests
